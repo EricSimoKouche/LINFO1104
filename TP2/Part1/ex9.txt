@@ -1,0 +1,18 @@
+(1) -
+    a - le second menu est "Carte.2"
+    b - Il correspond au second champ de Carte
+
+(2) - 
+    a - le plat du second menu est : Carte.2.plat = 'saumon fume et pommes de terre'
+    b - l'entrée du premier menu est : Carte.1.entree = 'salade verte aux lardons'
+    c - Ces valeurs sont de types string (chaine de caracteres)
+
+(3) - 
+    Le montant total s'élèvera à 10*N1 + 12*N2 + 9*N3
+
+(4) - 
+    a - Puisque carte contient 3 arguments alors son arite est de 3
+    b - Celle de chacun de ces menus
+        * menu 1 = 3
+        * menu 2 = 3
+        * menu 3 = 2
